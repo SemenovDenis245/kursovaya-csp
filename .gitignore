@@ -1,0 +1,29 @@
+# Зависимости Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Папки сборки
+dist/
+build/
+
+# Переменные окружения (пароли и секреты)
+.env
+.env.local
+.env.production
+
+# Файлы ОС
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Тесты и покрытие
+coverage/
+.nyc_output/
